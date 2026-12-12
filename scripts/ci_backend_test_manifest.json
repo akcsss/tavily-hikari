@@ -1008,7 +1008,8 @@
         "server::tests::admin_token_filters_and_maintenance::manual_",
         "server::tests::upstream_support_and_manual_jobs::manual_",
         "server::scheduler_tests::",
-        "server::dashboard_integrity_admission_tests::"
+        "server::dashboard_integrity_admission_tests::",
+        "server::tests::scheduled_jobs_retention::"
       ]
     },
     {
