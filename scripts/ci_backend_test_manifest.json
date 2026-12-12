@@ -534,7 +534,9 @@
         "tests::usage_series_and_backfills::monthly_",
         "tests::proxy_affinity_and_summary::quarantine_",
         "tests::proxy_affinity_and_summary::quarantined_",
-        "tests::observability_and_lifecycle::published_"
+        "tests::observability_and_lifecycle::published_",
+        "tests::scheduled_jobs_retention::",
+        "store::retention_"
       ]
     },
     {
